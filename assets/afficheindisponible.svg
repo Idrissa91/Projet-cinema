@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Affiche non disponible">
+  <rect width="400" height="600" fill="#18181d"/>
+  <circle cx="200" cy="245" r="105" fill="#c8102e"/>
+  <circle cx="200" cy="245" r="120" fill="none" stroke="#c8102e" stroke-width="2" stroke-dasharray="5 12" opacity="0.5"/>
+  <path d="M175 180 L275 245 L175 310 Z" fill="#ffffff"/>
+  <text x="200" y="420" font-family="Arial,sans-serif" font-size="35" font-weight="bold" text-anchor="middle"><tspan fill="#ffffff">MOVIES</tspan><tspan fill="#c8102e">VIBE</tspan></text>
+  <text x="200" y="460" fill="#c4c4cc" font-family="Arial,sans-serif" font-size="21" text-anchor="middle">Affiche non disponible</text>
+</svg>

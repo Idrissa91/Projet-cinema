@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez l'équipe MoviesVibe pour une question ou une suggestion de film.">
+  <title>Contact </title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <a class="acces-contenu" href="#contenu">Aller au contenu</a>
+  <header class="entete-site">
+    <nav class="navbar navbar-expand-md" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html" aria-label="MoviesVibe - Accueil"><span
+            class="nom-movies">Movies</span><span class="nom-vibe">Vibe</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span
+            class="navbar-toggler-icon"></span></button>
+        <div id="menu" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto gap-md-3">
+            <li class="nav-item"><a class="nav-link" href="./index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="./search.html">Rechercher un film</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenu" class="section-contenu page-contact">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-start">
+        <div class="col-12 col-lg-5">
+          <p class="texte-banniere">Restons en contact</p>
+          <h1 class="display-5 fw-bold mb-3">Une question ? Parlons cinéma.</h1>
+          <p class="introduction-page mb-4">Une suggestion de film, une remarque ou une question sur MoviesVibe ?</p>
+          <div class="encart-contact">
+            <h2 class="h5 fw-bold mb-3">Nous sommes à votre écoute</h2>
+            <p class="texte-secondaire mb-3">MoviesVibe facilite la découverte de films et vous aide à explorer le
+              cinéma, une histoire à la fois.</p>
+            <a href="./search.html" class="lien-contact-recherche">Découvrir les films <span
+                aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-7">
+          <form id="formulaire-contact" class="formulaire-contact" action="https://api.web3forms.com/submit"
+            method="POST">
+
+            <input type="hidden" name="access_key" value="3e6a5cb3-d7c0-4700-8724-231f5b4a5d6d">
+
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-4">
+              <div>
+                <h2 class="h4 fw-bold mb-2">Envoyer un message</h2>
+              </div>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label fw-semibold" for="nom-contact">
+                  Nom complet
+                </label>
+                <input class="form-control" id="nom-contact" name="name" type="text" placeholder="Votre nom"
+                  autocomplete="name" required>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label class="form-label fw-semibold" for="email-contact">
+                  Adresse e-mail
+                </label>
+                <input class="form-control" id="email-contact" name="email" type="email" placeholder="vous@exemple.com"
+                  autocomplete="email" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-semibold" for="sujet-contact">
+                  Sujet
+                </label>
+                <select class="form-select" id="sujet-contact" name="subject" required>
+                  <option value="" selected disabled>Choisir un sujet</option>
+                  <option value="Question sur MoviesVibe">Question sur MoviesVibe</option>
+                  <option value="Suggestion de film">Suggestion de film</option>
+                  <option value="Problème technique">Problème technique</option>
+                  <option value="Autre demande">Autre demande</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-semibold" for="message-contact">
+                  Votre message
+                </label>
+                <textarea class="form-control zone-message" id="message-contact" name="message"
+                  placeholder="Écrivez votre message ici" rows="6" required></textarea>
+              </div>
+            </div>
+            <button type="submit" id="envoyer-contact" class="btn bouton-rouge mt-2 w-100">
+              Envoyer le message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+  <footer class="pied-de-page">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-5">
+          <a class="marque-footer" href="./index.html" aria-label="MoviesVibe - Accueil"><span
+              class="nom-movies">Movies</span><span class="nom-vibe">Vibe</span></a>
+          <p class="description-footer mt-3 mb-0">MoviesVibe est un univers dédié aux passionnés de cinéma, pensé pour
+            partager le plaisir du grand écran et donner envie de découvrir de nouvelles histoires. Une invitation à
+            vivre le cinéma, simplement et avec passion.</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h2 class="titre-footer">Navigation</h2>
+          <ul class="list-unstyled liens-footer mb-0">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./search.html">Rechercher un film</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-8 col-lg-4">
+          <h2 class="titre-footer">Réseaux sociaux</h2>
+
+          <div class="d-flex gap-3">
+            <a href="https://www.instagram.com/" class="lien-reseau" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.facebook.com/" class="lien-reseau" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.youtube.com/" class="lien-reseau" target="_blank" rel="noopener noreferrer"
+              aria-label="YouTube">
+              <i class="bi bi-youtube" aria-hidden="true"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>
+
+</html>
