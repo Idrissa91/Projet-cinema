@@ -108,3 +108,7 @@ GitHub permet de conserver le code source et de consulter les différentes versi
 Les informations des films proviennent de API OMDb.
 
 https://www.omdbapi.com/
+
+## Dépôt GitHub
+
+https://github.com/Idrissa91/Projet-cinema
